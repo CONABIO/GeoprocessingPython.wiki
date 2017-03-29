@@ -1,5 +1,5 @@
 Antes de empezar supondremos que se instaló
-(Anaconda)[https://www.continuum.io/anaconda-overview].
+[Anaconda](https://www.continuum.io/anaconda-overview).
 
 ## Crear un entorno
 
