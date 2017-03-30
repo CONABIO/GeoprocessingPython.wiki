@@ -39,7 +39,7 @@ debemos elegir los que sean correctos para nuestra arquitectura, 32 vs 64 bits.
 Primero instalaremos unos paquetes base
 
 ```
-conda install anaconda-client pywin32 psutil numexpr cython pytables sqlalchemy statsmodels bottleneck xlrd xlwt pillow matplotlib panda scikit-learn jupyter requests networkx
+conda install anaconda-client pywin32 psutil numexpr cython pytables sqlalchemy statsmodels bottleneck xlrd xlwt pillow matplotlib pandas scikit-learn jupyter requests networkx
 ```
 
 y ahora instalamos los paquetes que descargamos
